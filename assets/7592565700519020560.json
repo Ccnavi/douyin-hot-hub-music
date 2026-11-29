@@ -5,7 +5,7 @@
   "author": "VZEUS",
   "album": "Heroes 3",
   "heat": 16521026,
-  "user_count": 262434,
+  "user_count": 262445,
   "duration": 110,
   "duration_formatted": "110秒",
   "is_original": false,
@@ -13,12 +13,11 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-11-29 05:22",
+  "update_time": "2026-11-29 18:12",
   "files": {
     "cover_image": "images/7592565700519020560.jpg",
-    "audio": "music/7592565700519020560.mp3",
-    "lyrics": "",
-    "chorus": "chorus/7592565700519020560_chorus.mp3"
+    "audio": "assets/music/7592565700519020560.mp3",
+    "lyrics": ""
   },
   "high_peak": {
     "time_range": "78.528秒 - 108.480秒 (持续29.952秒)",
@@ -47,8 +46,8 @@
     "lyric_url": ""
   },
   "audio_info": {
-    "is_full_audio": true,
-    "audio_type": "full",
-    "has_chorus_segment": true
+    "is_full_audio": false,
+    "audio_type": "chorus",
+    "has_chorus_segment": false
   }
 }
