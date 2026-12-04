@@ -1,11 +1,11 @@
 {
   "id": "7330698422363686948",
-  "rank": 59,
+  "rank": 58,
   "title": "Autumn Leaf",
   "author": "RePlus (リプラス)",
   "album": "RELAX and SMOOTH",
   "heat": 16229643,
-  "user_count": 224872,
+  "user_count": 224765,
   "duration": 229,
   "duration_formatted": "229秒",
   "is_original": false,
@@ -13,7 +13,7 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-02 04:02",
+  "update_time": "2026-12-04 17:48",
   "files": {
     "cover_image": "images/7330698422363686948.jpg",
     "audio": "music/7330698422363686948.mp3",
