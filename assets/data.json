@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-04 17:48:36",
-  "count": 58,
+  "update_time": "2026-12-05 09:39:10",
+  "count": 59,
   "musics": [
     {
       "id": "7613266934335408171",
@@ -9,7 +9,7 @@
       "author": "Submerge沦陷",
       "album": "Peach",
       "heat": 18530543,
-      "user_count": 666645,
+      "user_count": 666900,
       "duration": 31,
       "duration_formatted": "31秒",
       "is_original": false,
@@ -17,7 +17,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:28",
+      "update_time": "2026-12-05 09:32",
       "files": {
         "cover_image": "images/7613266934335408171.jpg",
         "audio": "music/7613266934335408171.mp3",
@@ -50,7 +50,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oAgGwAzAIPeAQeLAT8LFPgMelHgzCva8hQDp1H"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oAgGwAzAIPeAQeLAT8LFPgMelHgzCva8hQDp1H"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -59,13 +59,68 @@
       }
     },
     {
-      "id": "7611367330401699891",
+      "id": "7711745520856221714",
       "rank": 2,
+      "title": "喂养回忆（剪辑版） ",
+      "author": "井迪",
+      "album": "",
+      "heat": 18685453,
+      "user_count": 30877,
+      "duration": 28,
+      "duration_formatted": "28秒",
+      "is_original": false,
+      "is_commerce_music": false,
+      "is_aed_music": false,
+      "has_copyright": true,
+      "can_background_play": true,
+      "update_time": "2026-12-05 09:32",
+      "files": {
+        "cover_image": "images/7711745520856221714.jpg",
+        "audio": "music/7711745520856221714.mp3",
+        "lyrics": "lyrics/7711745520856221714.lrc",
+        "chorus": "chorus/7711745520856221714_chorus.mp3",
+        "chorus_lyrics": "chorus_lyrics/7711745520856221714_chorus.lrc",
+        "raw_lyrics": "raw_lyrics/7711745520856221714.json",
+        "chorus_raw_lyrics": "raw_lyrics/7711745520856221714_chorus.json"
+      },
+      "high_peak": {
+        "time_range": "142.272秒 - 168.191秒 (持续25.919秒)",
+        "start_seconds": 142.272,
+        "duration_seconds": 25.919
+      },
+      "tags": {
+        "Languages": [
+          "Chinese"
+        ],
+        "Moods": [
+          "Sorrow"
+        ],
+        "Genres": [
+          "Pop",
+          "Chinese Pop"
+        ],
+        "Themes": [
+          "Love"
+        ],
+        "SingingVersions": null
+      },
+      "music_info": {
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oA0tBBDQzECOfAajXT6tEfAMMgEsIBDArESZAF"
+      },
+      "audio_info": {
+        "is_full_audio": false,
+        "audio_type": "chorus",
+        "has_chorus_segment": true
+      }
+    },
+    {
+      "id": "7611367330401699891",
+      "rank": 3,
       "title": "Starlight (氛围纯享版)",
       "author": "BlastW",
       "album": "飞驰人生",
       "heat": 18345976,
-      "user_count": 3978064,
+      "user_count": 3979342,
       "duration": 132,
       "duration_formatted": "132秒",
       "is_original": false,
@@ -73,7 +128,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:28",
+      "update_time": "2026-12-05 09:32",
       "files": {
         "cover_image": "images/7611367330401699891.jpg",
         "audio": "music/7611367330401699891.mp3",
@@ -107,12 +162,12 @@
     },
     {
       "id": "7614134406065145891",
-      "rank": 3,
+      "rank": 4,
       "title": "ICEMAN X Timeless（5757E Remix）（剪辑版）",
       "author": "5757E",
       "album": "",
       "heat": 17823739,
-      "user_count": 361531,
+      "user_count": 361491,
       "duration": 32,
       "duration_formatted": "32秒",
       "is_original": false,
@@ -120,7 +175,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:28",
+      "update_time": "2026-12-05 09:32",
       "files": {
         "cover_image": "images/7614134406065145891.jpg",
         "audio": "music/7614134406065145891.mp3",
@@ -163,12 +218,12 @@
     },
     {
       "id": "7603751861397768208",
-      "rank": 4,
+      "rank": 5,
       "title": "失眠了",
       "author": "吴琳珂Moske",
       "album": "失眠了",
       "heat": 17788623,
-      "user_count": 1037970,
+      "user_count": 1037548,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -176,7 +231,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:28",
+      "update_time": "2026-12-05 09:32",
       "files": {
         "cover_image": "images/7603751861397768208.jpg",
         "audio": "music/7603751861397768208.mp3",
@@ -209,7 +264,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oUDAHvVyEEW2EP92MYairrBUhjiqAAuYGAxAG"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oUDAHvVyEEW2EP92MYairrBUhjiqAAuYGAxAG"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -219,12 +274,12 @@
     },
     {
       "id": "7603937793131841599",
-      "rank": 5,
+      "rank": 6,
       "title": "幻昼3.0 (纯音版)",
       "author": "昨夜梦醒",
       "album": "风景",
       "heat": 17615912,
-      "user_count": 761111,
+      "user_count": 760975,
       "duration": 134,
       "duration_formatted": "134秒",
       "is_original": false,
@@ -232,7 +287,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:28",
+      "update_time": "2026-12-05 09:33",
       "files": {
         "cover_image": "images/7603937793131841599.jpg",
         "audio": "music/7603937793131841599.mp3",
@@ -274,12 +329,12 @@
     },
     {
       "id": "7612495195403487266",
-      "rank": 6,
+      "rank": 7,
       "title": "如果我一颗心被你俘虏",
       "author": "好久不见",
       "album": "",
       "heat": 17542190,
-      "user_count": 479188,
+      "user_count": 479065,
       "duration": 173,
       "duration_formatted": "173秒",
       "is_original": false,
@@ -287,7 +342,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:28",
+      "update_time": "2026-12-05 09:33",
       "files": {
         "cover_image": "images/7612495195403487266.jpg",
         "audio": "music/7612495195403487266.mp3",
@@ -321,7 +376,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oAYWQFDzZtBGBEAR2pEEC7BCjAogteAVqpfPwC"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oAYWQFDzZtBGBEAR2pEEC7BCjAogteAVqpfPwC"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -331,12 +386,12 @@
     },
     {
       "id": "7582416301210044442",
-      "rank": 7,
+      "rank": 8,
       "title": "我和你要去闻闻新鲜的春天",
       "author": "梦翎",
       "album": "我和你要去闻闻新鲜的春天",
       "heat": 17493295,
-      "user_count": 686223,
+      "user_count": 686079,
       "duration": 159,
       "duration_formatted": "159秒",
       "is_original": false,
@@ -344,7 +399,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:29",
+      "update_time": "2026-12-05 09:33",
       "files": {
         "cover_image": "images/7582416301210044442.jpg",
         "audio": "music/7582416301210044442.mp3",
@@ -388,12 +443,12 @@
     },
     {
       "id": "7598010257508223026",
-      "rank": 8,
+      "rank": 9,
       "title": "马年进行曲",
       "author": "行走的荷尔蒙",
       "album": "马年进行曲",
       "heat": 17423830,
-      "user_count": 3972700,
+      "user_count": 3973638,
       "duration": 205,
       "duration_formatted": "205秒",
       "is_original": false,
@@ -401,9 +456,9 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:29",
+      "update_time": "2026-12-05 09:33",
       "files": {
-        "cover_image": "assets/images/7598010257508223026.jpg",
+        "cover_image": "images/7598010257508223026.jpg",
         "audio": "music/7598010257508223026.mp3",
         "lyrics": "",
         "chorus": "chorus/7598010257508223026_chorus.mp3"
@@ -442,12 +497,12 @@
     },
     {
       "id": "7613365272854906896",
-      "rank": 9,
+      "rank": 10,
       "title": "City In Slow time",
       "author": "Prologue",
       "album": "Prologue_vol.1",
       "heat": 17218254,
-      "user_count": 155421,
+      "user_count": 155385,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -455,7 +510,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:35",
+      "update_time": "2026-12-05 09:33",
       "files": {
         "cover_image": "images/7613365272854906896.jpg",
         "audio": "music/7613365272854906896.mp3",
@@ -489,7 +544,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oEuC8BEmCGDAZQgSQgAVF96BfjQACpEtZHEve7"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oEuC8BEmCGDAZQgSQgAVF96BfjQACpEtZHEve7"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -499,12 +554,12 @@
     },
     {
       "id": "7541347542053636906",
-      "rank": 10,
+      "rank": 11,
       "title": "来不及爱你-降速版",
       "author": "h3R3",
       "album": "来不及爱你",
       "heat": 17160579,
-      "user_count": 840514,
+      "user_count": 840282,
       "duration": 39,
       "duration_formatted": "39秒",
       "is_original": false,
@@ -512,7 +567,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:35",
+      "update_time": "2026-12-05 09:33",
       "files": {
         "cover_image": "images/7541347542053636906.jpg",
         "audio": "music/7541347542053636906.mp3",
@@ -543,12 +598,12 @@
     },
     {
       "id": "7611130444843960337",
-      "rank": 11,
+      "rank": 12,
       "title": "传奇(Remix)",
       "author": "DJ不眠星",
       "album": "传奇(Remix)",
       "heat": 17112667,
-      "user_count": 797994,
+      "user_count": 797948,
       "duration": 160,
       "duration_formatted": "160秒",
       "is_original": false,
@@ -556,7 +611,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:35",
+      "update_time": "2026-12-05 09:33",
       "files": {
         "cover_image": "images/7611130444843960337.jpg",
         "audio": "music/7611130444843960337.mp3",
@@ -589,7 +644,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okEeAIfIGnr8QKheAIe5V7AAWLdRAUMrfZYN08"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okEeAIfIGnr8QKheAIe5V7AAWLdRAUMrfZYN08"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -599,12 +654,12 @@
     },
     {
       "id": "7595207640864655369",
-      "rank": 12,
+      "rank": 13,
       "title": "咏春 (氛围版)（Cover 七朵组合）",
       "author": "图钉姐",
       "album": "",
       "heat": 17097339,
-      "user_count": 953386,
+      "user_count": 953249,
       "duration": 233,
       "duration_formatted": "233秒",
       "is_original": false,
@@ -612,7 +667,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:35",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7595207640864655369.jpg",
         "audio": "music/7595207640864655369.mp3",
@@ -655,12 +710,12 @@
     },
     {
       "id": "7601122313841313793",
-      "rank": 13,
+      "rank": 14,
       "title": "心绪(我想要的只是你在我身边)",
       "author": "宇宙草",
       "album": "",
       "heat": 17095380,
-      "user_count": 222914,
+      "user_count": 222925,
       "duration": 29,
       "duration_formatted": "29秒",
       "is_original": false,
@@ -668,7 +723,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7601122313841313793.jpg",
         "audio": "music/7601122313841313793.mp3",
@@ -709,12 +764,12 @@
     },
     {
       "id": "7599573295705688065",
-      "rank": 14,
+      "rank": 15,
       "title": "You And Me",
       "author": "Jamvana/ZEKEN",
       "album": "You And Me",
       "heat": 17045782,
-      "user_count": 1451189,
+      "user_count": 1451202,
       "duration": 162,
       "duration_formatted": "162秒",
       "is_original": false,
@@ -722,7 +777,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7599573295705688065.jpg",
         "audio": "music/7599573295705688065.mp3",
@@ -755,7 +810,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oAX9OFRtEEDEgI0eFQfwHAICZA2gpDQCBAkABU"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oAX9OFRtEEDEgI0eFQfwHAICZA2gpDQCBAkABU"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -765,12 +820,12 @@
     },
     {
       "id": "7577280715662919715",
-      "rank": 15,
+      "rank": 16,
       "title": "花间",
       "author": "演奏",
       "album": "济公Ⅰ、Ⅱ(二)",
       "heat": 16998968,
-      "user_count": 202112,
+      "user_count": 202180,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -778,7 +833,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7577280715662919715.jpg",
         "audio": "music/7577280715662919715.mp3",
@@ -818,12 +873,12 @@
     },
     {
       "id": "7600968849777084443",
-      "rank": 16,
+      "rank": 17,
       "title": "别辜负眼前季节 (咏春DJ)",
       "author": "阿兰",
       "album": "八万",
       "heat": 16925494,
-      "user_count": 4662142,
+      "user_count": 4661763,
       "duration": 199,
       "duration_formatted": "199秒",
       "is_original": false,
@@ -831,7 +886,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7600968849777084443.jpg",
         "audio": "music/7600968849777084443.mp3",
@@ -876,12 +931,12 @@
     },
     {
       "id": "7543081193115584539",
-      "rank": 17,
+      "rank": 18,
       "title": "ditto(氛围感)",
       "author": "@天子",
       "album": "Africa",
       "heat": 16923027,
-      "user_count": 233100,
+      "user_count": 233191,
       "duration": 101,
       "duration_formatted": "101秒",
       "is_original": false,
@@ -889,7 +944,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7543081193115584539.jpg",
         "audio": "music/7543081193115584539.mp3",
@@ -928,12 +983,12 @@
     },
     {
       "id": "7609557452958468123",
-      "rank": 18,
+      "rank": 19,
       "title": "拿下拿下（Cover 王者阿水 & 阿水）（剪辑版）",
       "author": "长顺",
       "album": "",
       "heat": 16906061,
-      "user_count": 1672411,
+      "user_count": 1671873,
       "duration": 15,
       "duration_formatted": "15秒",
       "is_original": false,
@@ -941,7 +996,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7609557452958468123.jpg",
         "audio": "music/7609557452958468123.mp3",
@@ -974,7 +1029,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocM9EfeDIADeKU4rI7A9UMV4ANuf7A4mCASYfg"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocM9EfeDIADeKU4rI7A9UMV4ANuf7A4mCASYfg"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -984,12 +1039,12 @@
     },
     {
       "id": "7613585934358251547",
-      "rank": 19,
+      "rank": 20,
       "title": "Someone In The Crowd(纯音乐)",
       "author": "BlastW",
       "album": "Poker",
       "heat": 16865654,
-      "user_count": 356312,
+      "user_count": 356394,
       "duration": 151,
       "duration_formatted": "151秒",
       "is_original": false,
@@ -997,7 +1052,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:35",
       "files": {
         "cover_image": "images/7613585934358251547.jpg",
         "audio": "music/7613585934358251547.mp3",
@@ -1038,12 +1093,12 @@
     },
     {
       "id": "268443345864265728",
-      "rank": 20,
+      "rank": 21,
       "title": "春风吹",
       "author": "方大同",
       "album": "The Soulboy Collection",
       "heat": 16861992,
-      "user_count": 298640,
+      "user_count": 298565,
       "duration": 30,
       "duration_formatted": "30秒",
       "is_original": false,
@@ -1051,7 +1106,7 @@
       "is_aed_music": true,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/268443345864265728.jpg",
         "audio": "music/268443345864265728.mp3",
@@ -1099,12 +1154,12 @@
     },
     {
       "id": "7607786623845828642",
-      "rank": 21,
+      "rank": 22,
       "title": "你不必是一朵花（剪辑版）",
       "author": "J.H.H",
       "album": "",
       "heat": 16817955,
-      "user_count": 2364386,
+      "user_count": 2364250,
       "duration": 42,
       "duration_formatted": "42秒",
       "is_original": true,
@@ -1112,7 +1167,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7607786623845828642.jpg",
         "audio": "music/7607786623845828642.mp3",
@@ -1146,7 +1201,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okUAghvLDC4I4FLzDDHIcELAAbaPAbeBfRhGIe"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okUAghvLDC4I4FLzDDHIcELAAbaPAbeBfRhGIe"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1156,12 +1211,12 @@
     },
     {
       "id": "7592128372325877786",
-      "rank": 22,
+      "rank": 23,
       "title": "几分之几（氛围r&b）（Cover 卢广仲）（剪辑版）",
       "author": "PPR",
       "album": "",
       "heat": 16777254,
-      "user_count": 575841,
+      "user_count": 575738,
       "duration": 25,
       "duration_formatted": "25秒",
       "is_original": false,
@@ -1169,7 +1224,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7592128372325877786.jpg",
         "audio": "music/7592128372325877786.mp3",
@@ -1204,7 +1259,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocGUk4E8CiBAdQYoBWAXFhrXE7irIiwAAaAvW"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocGUk4E8CiBAdQYoBWAXFhrXE7irIiwAAaAvW"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1214,12 +1269,12 @@
     },
     {
       "id": "7072025486540408869",
-      "rank": 23,
+      "rank": 24,
       "title": "你说我们星座不相配 (Remix)",
       "author": "Levn Music",
       "album": "潮男旋律",
       "heat": 16768175,
-      "user_count": 168960,
+      "user_count": 168950,
       "duration": 262,
       "duration_formatted": "262秒",
       "is_original": true,
@@ -1227,7 +1282,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7072025486540408869.jpg",
         "audio": "music/7072025486540408869.mp3",
@@ -1259,7 +1314,7 @@
         "SingingVersions": null
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/90f1335e70fa419eb8aee04df2cdbedd"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/90f1335e70fa419eb8aee04df2cdbedd"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -1269,12 +1324,12 @@
     },
     {
       "id": "7599963494714558480",
-      "rank": 24,
+      "rank": 25,
       "title": "读心术（束一个马尾束起所有伤悲）",
       "author": "卓文萱",
       "album": "幸福氧气",
       "heat": 16767267,
-      "user_count": 1225514,
+      "user_count": 1225273,
       "duration": 34,
       "duration_formatted": "34秒",
       "is_original": false,
@@ -1282,7 +1337,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:36",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7599963494714558480.jpg",
         "audio": "music/7599963494714558480.mp3",
@@ -1315,7 +1370,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okAeBLfrKeUm0GItIkDGbXAfF7I1lm3AAAFKI6"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okAeBLfrKeUm0GItIkDGbXAfF7I1lm3AAAFKI6"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1325,12 +1380,12 @@
     },
     {
       "id": "7614522248834811921",
-      "rank": 25,
+      "rank": 26,
       "title": "爱要拐几个弯才来",
       "author": "王齐语",
       "album": "天空下起相思雨",
       "heat": 16758342,
-      "user_count": 354292,
+      "user_count": 354198,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -1338,7 +1393,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7614522248834811921.jpg",
         "audio": "music/7614522248834811921.mp3",
@@ -1372,7 +1427,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oMjfipACfCB8AwDttu6urnEggFZ2orXAbQEEBt"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oMjfipACfCB8AwDttu6urnEggFZ2orXAbQEEBt"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1382,12 +1437,12 @@
     },
     {
       "id": "7598919078564907024",
-      "rank": 26,
+      "rank": 27,
       "title": "也不是谁的错",
       "author": "新海鹅乐队",
       "album": "曾经的过往和事",
       "heat": 16750599,
-      "user_count": 85272,
+      "user_count": 85188,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -1395,7 +1450,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7598919078564907024.jpg",
         "audio": "music/7598919078564907024.mp3",
@@ -1431,7 +1486,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okcfg3DAAEpAFDT4VQfBZ2gAi7aHjItUCEBHgE"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okcfg3DAAEpAFDT4VQfBZ2gAi7aHjItUCEBHgE"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1441,12 +1496,12 @@
     },
     {
       "id": "7439986145566492735",
-      "rank": 27,
+      "rank": 28,
       "title": "here with me (Tove Ball Remix)",
       "author": "Tove Ball",
       "album": "",
       "heat": 16736118,
-      "user_count": 1397965,
+      "user_count": 1397913,
       "duration": 187,
       "duration_formatted": "187秒",
       "is_original": true,
@@ -1454,7 +1509,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7439986145566492735.jpg",
         "audio": "music/7439986145566492735.mp3",
@@ -1487,7 +1542,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ooBABiLhKo3UBBqAsfKAIMW8QhiNgBAECznQEW"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ooBABiLhKo3UBBqAsfKAIMW8QhiNgBAECznQEW"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -1497,12 +1552,12 @@
     },
     {
       "id": "7598742131261458483",
-      "rank": 28,
+      "rank": 29,
       "title": "光头强小曲 (DJ版)",
       "author": "Fkll",
       "album": "You And Me",
       "heat": 16734760,
-      "user_count": 1142834,
+      "user_count": 1142627,
       "duration": 178,
       "duration_formatted": "178秒",
       "is_original": false,
@@ -1510,7 +1565,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7598742131261458483.jpg",
         "audio": "music/7598742131261458483.mp3",
@@ -1553,12 +1608,12 @@
     },
     {
       "id": "7613334587516389428",
-      "rank": 29,
+      "rank": 30,
       "title": "假心话",
       "author": "M3mo",
       "album": "",
       "heat": 16731198,
-      "user_count": 233121,
+      "user_count": 233300,
       "duration": 121,
       "duration_formatted": "121秒",
       "is_original": false,
@@ -1566,7 +1621,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7613334587516389428.jpg",
         "audio": "music/7613334587516389428.mp3",
@@ -1607,12 +1662,12 @@
     },
     {
       "id": "7576478680769660978",
-      "rank": 30,
+      "rank": 31,
       "title": "只愿与你长相守",
       "author": "空白格",
       "album": "一滴泪的重量",
       "heat": 16720655,
-      "user_count": 1529589,
+      "user_count": 1528885,
       "duration": 183,
       "duration_formatted": "183秒",
       "is_original": false,
@@ -1620,7 +1675,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7576478680769660978.jpg",
         "audio": "music/7576478680769660978.mp3",
@@ -1668,12 +1723,12 @@
     },
     {
       "id": "7189933455286601784",
-      "rank": 31,
+      "rank": 32,
       "title": "你很哇塞(女神节版)",
       "author": "夏梓薰",
       "album": "",
       "heat": 16713582,
-      "user_count": 472958,
+      "user_count": 472866,
       "duration": 52,
       "duration_formatted": "52秒",
       "is_original": true,
@@ -1681,7 +1736,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:36",
       "files": {
         "cover_image": "images/7189933455286601784.jpg",
         "audio": "music/7189933455286601784.mp3",
@@ -1727,12 +1782,12 @@
     },
     {
       "id": "7607026727022888994",
-      "rank": 32,
+      "rank": 33,
       "title": "Scared 2 be lonely beat（当真爱降临）（剪辑版）",
       "author": "Yn1jasper",
       "album": "",
       "heat": 16710983,
-      "user_count": 260439,
+      "user_count": 260584,
       "duration": 49,
       "duration_formatted": "49秒",
       "is_original": false,
@@ -1740,7 +1795,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7607026727022888994.jpg",
         "audio": "music/7607026727022888994.mp3",
@@ -1771,7 +1826,7 @@
         "SingingVersions": null
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o8IAIAGeoheIv11m7QfmlALQwA8GzFAGKQN2fF"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o8IAIAGeoheIv11m7QfmlALQwA8GzFAGKQN2fF"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -1781,12 +1836,12 @@
     },
     {
       "id": "7592875430232623144",
-      "rank": 33,
+      "rank": 34,
       "title": "幸福降临（剪辑版）",
       "author": "刘星宇",
       "album": "",
       "heat": 16704905,
-      "user_count": 1635568,
+      "user_count": 1636248,
       "duration": 29,
       "duration_formatted": "29秒",
       "is_original": false,
@@ -1794,7 +1849,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7592875430232623144.jpg",
         "audio": "music/7592875430232623144.mp3",
@@ -1834,12 +1889,12 @@
     },
     {
       "id": "7613827691881515025",
-      "rank": 34,
+      "rank": 35,
       "title": "想看你笑想和你闹",
       "author": "熊志朝",
       "album": "我再也看不见深夜的眼泪",
       "heat": 16704404,
-      "user_count": 32129,
+      "user_count": 32156,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -1847,9 +1902,9 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:37",
+      "update_time": "2026-12-05 09:37",
       "files": {
-        "cover_image": "assets/images/7613827691881515025.jpg",
+        "cover_image": "images/7613827691881515025.jpg",
         "audio": "music/7613827691881515025.mp3",
         "lyrics": "lyrics/7613827691881515025.lrc",
         "chorus_lyrics": "chorus_lyrics/7613827691881515025_chorus.lrc",
@@ -1881,7 +1936,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oIApAfsWDBCpFAFtzsEMD9ETrBQEfkGg3PZ0EC"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oIApAfsWDBCpFAFtzsEMD9ETrBQEfkGg3PZ0EC"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1891,12 +1946,12 @@
     },
     {
       "id": "7583663202706213682",
-      "rank": 35,
+      "rank": 36,
       "title": "天下第一好",
       "author": "李小眼",
       "album": "天下第一好",
       "heat": 16672278,
-      "user_count": 6914979,
+      "user_count": 6922611,
       "duration": 20,
       "duration_formatted": "20秒",
       "is_original": false,
@@ -1904,7 +1959,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7583663202706213682.jpg",
         "audio": "music/7583663202706213682.mp3",
@@ -1933,12 +1988,12 @@
     },
     {
       "id": "7613262724970170420",
-      "rank": 36,
+      "rank": 37,
       "title": "第一天（R&B律动版）（Cover 孙燕姿）（剪辑版）",
       "author": "时弦Sienn",
       "album": "",
       "heat": 16644672,
-      "user_count": 126147,
+      "user_count": 126138,
       "duration": 19,
       "duration_formatted": "19秒",
       "is_original": false,
@@ -1946,7 +2001,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7613262724970170420.jpg",
         "audio": "music/7613262724970170420.mp3",
@@ -1981,7 +2036,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okWlHSEQhqBisiKXCVsS01fLA8B0gAAEgAi08p"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/okWlHSEQhqBisiKXCVsS01fLA8B0gAAEgAi08p"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -1991,12 +2046,12 @@
     },
     {
       "id": "7561263228492892211",
-      "rank": 37,
+      "rank": 38,
       "title": "Memories",
       "author": "VodKe/Klinn",
       "album": "Memories",
       "heat": 16628528,
-      "user_count": 1474631,
+      "user_count": 1474703,
       "duration": 158,
       "duration_formatted": "158秒",
       "is_original": false,
@@ -2004,7 +2059,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7561263228492892211.jpg",
         "audio": "music/7561263228492892211.mp3",
@@ -2044,12 +2099,12 @@
     },
     {
       "id": "7604726740271925283",
-      "rank": 38,
+      "rank": 39,
       "title": "比比拉布 我的刀盾",
       "author": "阿吉野马",
       "album": "",
       "heat": 16612894,
-      "user_count": 535772,
+      "user_count": 535671,
       "duration": 145,
       "duration_formatted": "145秒",
       "is_original": true,
@@ -2057,7 +2112,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7604726740271925283.jpg",
         "audio": "music/7604726740271925283.mp3",
@@ -2103,12 +2158,12 @@
     },
     {
       "id": "7552893524178733082",
-      "rank": 39,
+      "rank": 40,
       "title": "一切都在变好（生命力BGM）",
       "author": "Martins Garix",
       "album": "一切都在变好（生命力BGM）",
       "heat": 16586655,
-      "user_count": 5837049,
+      "user_count": 5838611,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -2116,7 +2171,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7552893524178733082.jpg",
         "audio": "music/7552893524178733082.mp3",
@@ -2159,12 +2214,12 @@
     },
     {
       "id": "7588425296078637860",
-      "rank": 40,
+      "rank": 41,
       "title": "删照片 (你删了我的照片 也删了我的微信)",
       "author": "李承翰（C$H）/ ND姜兆轩",
       "album": "删照片",
       "heat": 16534478,
-      "user_count": 67975,
+      "user_count": 67966,
       "duration": 38,
       "duration_formatted": "38秒",
       "is_original": false,
@@ -2172,7 +2227,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7588425296078637860.jpg",
         "audio": "music/7588425296078637860.mp3",
@@ -2209,7 +2264,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oEB99SABfFCZA8DzajPTYREAIFzPfpYAegEEDs"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oEB99SABfFCZA8DzajPTYREAIFzPfpYAegEEDs"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -2219,12 +2274,12 @@
     },
     {
       "id": "7592565700519020560",
-      "rank": 41,
+      "rank": 42,
       "title": "Heroes 3",
       "author": "VZEUS",
       "album": "Heroes 3",
       "heat": 16521026,
-      "user_count": 262362,
+      "user_count": 262354,
       "duration": 110,
       "duration_formatted": "110秒",
       "is_original": false,
@@ -2232,7 +2287,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7592565700519020560.jpg",
         "audio": "music/7592565700519020560.mp3",
@@ -2273,12 +2328,12 @@
     },
     {
       "id": "7561006047303010321",
-      "rank": 42,
+      "rank": 43,
       "title": "左转灯 (1000 Times+1)",
       "author": "派偉俊/mac ova sea",
       "album": "左转灯 (1000 Times+1)",
       "heat": 16495708,
-      "user_count": 7145824,
+      "user_count": 7145351,
       "duration": 197,
       "duration_formatted": "197秒",
       "is_original": false,
@@ -2286,7 +2341,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7561006047303010321.jpg",
         "audio": "music/7561006047303010321.mp3",
@@ -2331,12 +2386,12 @@
     },
     {
       "id": "7611207034357368848",
-      "rank": 43,
+      "rank": 44,
       "title": "你知道天空有多藍",
       "author": "椅子樂團",
       "album": "愛的對白",
       "heat": 16495055,
-      "user_count": 5263613,
+      "user_count": 5263091,
       "duration": 33,
       "duration_formatted": "33秒",
       "is_original": false,
@@ -2344,7 +2399,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7611207034357368848.jpg",
         "audio": "music/7611207034357368848.mp3",
@@ -2388,12 +2443,12 @@
     },
     {
       "id": "7455601874746591249",
-      "rank": 44,
+      "rank": 45,
       "title": "鼠牛功夫高",
       "author": "DJ小念",
       "album": "十二生肖闯江湖",
       "heat": 16487212,
-      "user_count": 50202,
+      "user_count": 50207,
       "duration": 77,
       "duration_formatted": "77秒",
       "is_original": false,
@@ -2401,7 +2456,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:37",
       "files": {
         "cover_image": "images/7455601874746591249.jpg",
         "audio": "music/7455601874746591249.mp3",
@@ -2443,12 +2498,12 @@
     },
     {
       "id": "7596326723956853558",
-      "rank": 45,
+      "rank": 46,
       "title": "太聪明R&B版（剪辑版）",
       "author": "Dave",
       "album": "太聪明R&B版",
       "heat": 16486441,
-      "user_count": 136335,
+      "user_count": 136292,
       "duration": 93,
       "duration_formatted": "93秒",
       "is_original": false,
@@ -2456,7 +2511,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7596326723956853558.jpg",
         "audio": "music/7596326723956853558.mp3",
@@ -2485,12 +2540,12 @@
     },
     {
       "id": "7611036983691790345",
-      "rank": 46,
+      "rank": 47,
       "title": "ぎのようなときめき（兔子般的心动） 変速 ver.（剪辑版）",
       "author": "鱼饼吃橘子",
       "album": "",
       "heat": 16478840,
-      "user_count": 263095,
+      "user_count": 263016,
       "duration": 92,
       "duration_formatted": "92秒",
       "is_original": false,
@@ -2498,7 +2553,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7611036983691790345.jpg",
         "audio": "music/7611036983691790345.mp3",
@@ -2530,7 +2585,7 @@
         "SingingVersions": null
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oM3Eg8oET7ArA8paJFK8tpEAgDenfxCMZAB5CC"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oM3Eg8oET7ArA8paJFK8tpEAgDenfxCMZAB5CC"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -2540,12 +2595,12 @@
     },
     {
       "id": "6832151337652717581",
-      "rank": 47,
+      "rank": 48,
       "title": "他只是经过",
       "author": "h3R3/高旭",
       "album": "",
       "heat": 16470497,
-      "user_count": 227927,
+      "user_count": 228423,
       "duration": 41,
       "duration_formatted": "41秒",
       "is_original": true,
@@ -2553,7 +2608,7 @@
       "is_aed_music": true,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/6832151337652717581.jpg",
         "audio": "music/6832151337652717581.mp3",
@@ -2587,7 +2642,7 @@
         "SingingVersions": null
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/efa5352c20e84721bbb7cd7c51c97963"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/efa5352c20e84721bbb7cd7c51c97963"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -2597,12 +2652,12 @@
     },
     {
       "id": "7591805424114912010",
-      "rank": 48,
+      "rank": 49,
       "title": "雨过后的风景（某年某月某个星期几）",
       "author": "dizzydizzo蔡诗芸",
       "album": "雨过后的风景（情绪版）",
       "heat": 16461692,
-      "user_count": 2803541,
+      "user_count": 2802580,
       "duration": 31,
       "duration_formatted": "31秒",
       "is_original": false,
@@ -2610,7 +2665,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:42",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7591805424114912010.jpg",
         "audio": "music/7591805424114912010.mp3",
@@ -2655,12 +2710,12 @@
     },
     {
       "id": "7482770994295310374",
-      "rank": 49,
+      "rank": 50,
       "title": "咏春（副歌）",
       "author": "梨香JZH & 口古口古",
       "album": "",
       "heat": 16443804,
-      "user_count": 850924,
+      "user_count": 850796,
       "duration": 28,
       "duration_formatted": "28秒",
       "is_original": true,
@@ -2668,7 +2723,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:43",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7482770994295310374.jpg",
         "audio": "music/7482770994295310374.mp3",
@@ -2698,7 +2753,7 @@
         "SingingVersions": null
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o4LAeDvLIFgeHQAa2DBE6xSA3IGzAAFET8CJcf"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o4LAeDvLIFgeHQAa2DBE6xSA3IGzAAFET8CJcf"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -2708,12 +2763,12 @@
     },
     {
       "id": "7614150307036416006",
-      "rank": 50,
+      "rank": 51,
       "title": "雨日思绪（雨の日の想い）（剪辑版2）",
       "author": "鱼饼吃橘子",
       "album": "",
       "heat": 16389682,
-      "user_count": 55340,
+      "user_count": 55344,
       "duration": 80,
       "duration_formatted": "80秒",
       "is_original": true,
@@ -2721,7 +2776,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:43",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7614150307036416006.jpg",
         "audio": "music/7614150307036416006.mp3",
@@ -2755,7 +2810,7 @@
         ]
       },
       "music_info": {
-        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o4ZBwFBzAxcfD1yQBpEkCeQKxAEtEAx7DgDVEg"
+        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o4ZBwFBzAxcfD1yQBpEkCeQKxAEtEAx7DgDVEg"
       },
       "audio_info": {
         "is_full_audio": true,
@@ -2765,12 +2820,12 @@
     },
     {
       "id": "7609332944956196915",
-      "rank": 51,
+      "rank": 52,
       "title": "我欲成冰再也无退路（剪辑版）",
       "author": "迷雾里的幻境",
       "album": "",
       "heat": 16350580,
-      "user_count": 229357,
+      "user_count": 229265,
       "duration": 29,
       "duration_formatted": "29秒",
       "is_original": false,
@@ -2778,7 +2833,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:43",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7609332944956196915.jpg",
         "audio": "music/7609332944956196915.mp3",
@@ -2822,12 +2877,12 @@
     },
     {
       "id": "7614660052549388304",
-      "rank": 52,
+      "rank": 53,
       "title": "4 AM Humming",
       "author": "WI:ZY",
       "album": "4 AM Humming",
       "heat": 16297568,
-      "user_count": 148575,
+      "user_count": 148574,
       "duration": 60,
       "duration_formatted": "60秒",
       "is_original": false,
@@ -2835,9 +2890,9 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:43",
+      "update_time": "2026-12-05 09:38",
       "files": {
-        "cover_image": "assets/images/7614660052549388304.jpg",
+        "cover_image": "images/7614660052549388304.jpg",
         "audio": "music/7614660052549388304.mp3",
         "lyrics": "lyrics/7614660052549388304.lrc",
         "chorus": "chorus/7614660052549388304_chorus.mp3",
@@ -2881,12 +2936,12 @@
     },
     {
       "id": "7612711516403451931",
-      "rank": 53,
+      "rank": 54,
       "title": "够爱 (R&B版)（Cover 东城卫）（剪辑版）",
       "author": "大头钉",
       "album": "",
       "heat": 16286123,
-      "user_count": 54333,
+      "user_count": 54326,
       "duration": 29,
       "duration_formatted": "29秒",
       "is_original": false,
@@ -2894,7 +2949,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:48",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7612711516403451931.jpg",
         "audio": "music/7612711516403451931.mp3",
@@ -2927,7 +2982,7 @@
         "SingingVersions": null
       },
       "music_info": {
-        "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oMihN8DTEFCAE7B2vAEQAAtABegPfZDap0BDg4"
+        "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oMihN8DTEFCAE7B2vAEQAAtABegPfZDap0BDg4"
       },
       "audio_info": {
         "is_full_audio": false,
@@ -2937,12 +2992,12 @@
     },
     {
       "id": "7468232856016472080",
-      "rank": 54,
+      "rank": 55,
       "title": "远去的列车",
       "author": "四熹丸子",
       "album": "远去的列车",
       "heat": 16267636,
-      "user_count": 735597,
+      "user_count": 736116,
       "duration": 240,
       "duration_formatted": "240秒",
       "is_original": false,
@@ -2950,7 +3005,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:48",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7468232856016472080.jpg",
         "audio": "music/7468232856016472080.mp3",
@@ -2993,12 +3048,12 @@
     },
     {
       "id": "7513467386999097396",
-      "rank": 55,
+      "rank": 56,
       "title": "无尽幸福",
       "author": "凌晨一点的莱茵猫 & 二乘",
       "album": "",
       "heat": 16264933,
-      "user_count": 8297310,
+      "user_count": 8297839,
       "duration": 129,
       "duration_formatted": "129秒",
       "is_original": false,
@@ -3006,7 +3061,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:48",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7513467386999097396.jpg",
         "audio": "music/7513467386999097396.mp3",
@@ -3046,12 +3101,12 @@
     },
     {
       "id": "7612403400110344228",
-      "rank": 56,
+      "rank": 57,
       "title": "りんごなんてつまらなくないもん！（苹果才不无聊呢！）",
       "author": "鱼饼吃橘子",
       "album": "",
       "heat": 16258963,
-      "user_count": 33240,
+      "user_count": 33205,
       "duration": 199,
       "duration_formatted": "199秒",
       "is_original": false,
@@ -3059,7 +3114,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:48",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7612403400110344228.jpg",
         "audio": "music/7612403400110344228.mp3",
@@ -3102,12 +3157,12 @@
     },
     {
       "id": "7610434361887885362",
-      "rank": 57,
+      "rank": 58,
       "title": "我就爱这乱七八糟的生活",
       "author": "2menG",
       "album": "",
       "heat": 16254533,
-      "user_count": 397648,
+      "user_count": 397543,
       "duration": 190,
       "duration_formatted": "190秒",
       "is_original": false,
@@ -3115,7 +3170,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:48",
+      "update_time": "2026-12-05 09:38",
       "files": {
         "cover_image": "images/7610434361887885362.jpg",
         "audio": "music/7610434361887885362.mp3",
@@ -3160,12 +3215,12 @@
     },
     {
       "id": "7330698422363686948",
-      "rank": 58,
+      "rank": 59,
       "title": "Autumn Leaf",
       "author": "RePlus (リプラス)",
       "album": "RELAX and SMOOTH",
       "heat": 16229643,
-      "user_count": 224765,
+      "user_count": 224734,
       "duration": 229,
       "duration_formatted": "229秒",
       "is_original": false,
@@ -3173,7 +3228,7 @@
       "is_aed_music": false,
       "has_copyright": true,
       "can_background_play": true,
-      "update_time": "2026-12-04 17:48",
+      "update_time": "2026-12-05 09:39",
       "files": {
         "cover_image": "images/7330698422363686948.jpg",
         "audio": "music/7330698422363686948.mp3",
