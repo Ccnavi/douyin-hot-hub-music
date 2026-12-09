@@ -13,9 +13,9 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-09 06:46",
+  "update_time": "2026-12-09 14:32",
   "files": {
-    "cover_image": "images/7612403400110344228.jpg",
+    "cover_image": "assets/images/7612403400110344228.jpg",
     "audio": "music/7612403400110344228.mp3",
     "lyrics": "",
     "chorus": "chorus/7612403400110344228_chorus.mp3"
