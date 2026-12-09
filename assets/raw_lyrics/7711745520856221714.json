@@ -2,7 +2,7 @@
   {
     "start_time": 18.57,
     "end_time": 23.57,
-    "content": "走过嘈杂人间夕阳在凋零"
+    "content": "走过嘈杂人群夕阳在凋零"
   },
   {
     "start_time": 23.77,
@@ -22,7 +22,12 @@
   {
     "start_time": 35.21,
     "end_time": 40.21,
-    "content": "像灰色的云穿过了树林"
+    "content": "像灰色的云"
+  },
+  {
+    "start_time": 38.73,
+    "end_time": 43.73,
+    "content": "穿过了树影"
   },
   {
     "start_time": 41.53,
@@ -32,22 +37,37 @@
   {
     "start_time": 46.81,
     "end_time": 51.81,
-    "content": "我要怎么整理离开后留下的气息"
+    "content": "我要怎么整理"
+  },
+  {
+    "start_time": 49.05,
+    "end_time": 54.05,
+    "content": "离开后留下的气息"
   },
   {
     "start_time": 52.89,
     "end_time": 57.89,
-    "content": "怎么才能不惦记总是想再听听曾经"
+    "content": "怎么才能不惦记"
+  },
+  {
+    "start_time": 55.57,
+    "end_time": 60.57,
+    "content": "总是想在听一听曾经"
   },
   {
     "start_time": 60.29,
     "end_time": 65.28999999999999,
-    "content": "爱得太重或太轻都让我最后弄丢了你"
+    "content": "爱得太重或太轻"
+  },
+  {
+    "start_time": 63.17,
+    "end_time": 68.17,
+    "content": "都让我最后弄丢了你"
   },
   {
     "start_time": 67.45,
     "end_time": 72.45,
-    "content": "靠得太远太近哪种距离"
+    "content": "靠得太远太近那种距离"
   },
   {
     "start_time": 69.89,
@@ -55,14 +75,14 @@
     "content": "才能够和你安全地走到结局"
   },
   {
-    "start_time": 73.73,
-    "end_time": 78.73,
+    "start_time": 73.77,
+    "end_time": 78.77,
     "content": "我听见窗外雨下得急"
   },
   {
     "start_time": 77.53,
     "end_time": 82.53,
-    "content": "它落在想你每寸缝隙"
+    "content": "都落在想你每寸缝隙"
   },
   {
     "start_time": 81.33,
@@ -72,11 +92,16 @@
   {
     "start_time": 83.57,
     "end_time": 88.57,
-    "content": "再也没有力气回咬没有你的回忆"
+    "content": "再也没有力气"
   },
   {
-    "start_time": 88.53,
-    "end_time": 93.53,
+    "start_time": 85.37,
+    "end_time": 90.37,
+    "content": "喂养没有你的回忆"
+  },
+  {
+    "start_time": 88.57,
+    "end_time": 93.57,
     "content": "我听见心里的雨下不停"
   },
   {
@@ -92,22 +117,37 @@
   {
     "start_time": 114.93,
     "end_time": 119.93,
-    "content": "我要怎么整理离开后留下的气息"
+    "content": "我要怎么整理"
+  },
+  {
+    "start_time": 117.09,
+    "end_time": 122.09,
+    "content": "离开后留下的气息"
   },
   {
     "start_time": 120.93,
     "end_time": 125.93,
-    "content": "怎么才能不惦记总是想再听听曾经"
+    "content": "怎么才能不惦记"
+  },
+  {
+    "start_time": 123.61,
+    "end_time": 128.61,
+    "content": "总是想在听一听曾经"
   },
   {
     "start_time": 128.33,
     "end_time": 133.33,
-    "content": "爱得太重或太轻都让我最后弄丢了你"
+    "content": "爱得太重或太轻"
+  },
+  {
+    "start_time": 131.25,
+    "end_time": 136.25,
+    "content": "都让我最后弄丢了你"
   },
   {
     "start_time": 135.49,
     "end_time": 140.49,
-    "content": "靠得太远太近哪种距离"
+    "content": "靠得太远太近那种距离"
   },
   {
     "start_time": 137.97,
@@ -120,9 +160,9 @@
     "content": "我听见窗外雨下得急"
   },
   {
-    "start_time": 145.57,
-    "end_time": 150.57,
-    "content": "它落在想你每寸缝隙"
+    "start_time": 145.61,
+    "end_time": 150.61,
+    "content": "都落在想你每寸缝隙"
   },
   {
     "start_time": 149.41,
@@ -132,11 +172,16 @@
   {
     "start_time": 151.61,
     "end_time": 156.61,
-    "content": "再也没有力气回咬没有你的回忆"
+    "content": "再也没有力气"
   },
   {
-    "start_time": 157.41,
-    "end_time": 162.41,
+    "start_time": 153.41,
+    "end_time": 158.41,
+    "content": "喂养没有你的回忆"
+  },
+  {
+    "start_time": 157.21,
+    "end_time": 162.21,
     "content": "我听见心里的雨下不停"
   },
   {
@@ -152,12 +197,17 @@
   {
     "start_time": 172.21,
     "end_time": 177.21,
-    "content": "如果遇见只是场侥幸分开是注定"
+    "content": "如果遇见只是一场侥幸"
+  },
+  {
+    "start_time": 175.81,
+    "end_time": 180.81,
+    "content": "分开是注定"
   },
   {
     "start_time": 177.81,
     "end_time": 182.81,
-    "content": "这难过的字眼把毒酒兑一杯干净"
+    "content": "这难过的刺要拔多久才可以拔干净"
   },
   {
     "start_time": 182.09,
@@ -170,9 +220,9 @@
     "content": "我听见窗外的雨下得急"
   },
   {
-    "start_time": 189.05,
-    "end_time": 194.05,
-    "content": "它落在想你每寸缝隙"
+    "start_time": 189.01,
+    "end_time": 194.01,
+    "content": "都落在想你的每寸缝隙"
   },
   {
     "start_time": 192.37,
@@ -182,11 +232,16 @@
   {
     "start_time": 194.61,
     "end_time": 199.61,
-    "content": "再也没有力气回咬没有你的回忆"
+    "content": "再也没有力气"
   },
   {
-    "start_time": 199.61,
-    "end_time": 204.61,
+    "start_time": 196.37,
+    "end_time": 201.37,
+    "content": "喂养没有你的回忆"
+  },
+  {
+    "start_time": 199.57,
+    "end_time": 204.57,
     "content": "我听见心里的雨下不停"
   },
   {
