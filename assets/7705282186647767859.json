@@ -1,0 +1,42 @@
+{
+  "id": "7705282186647767859",
+  "rank": 3,
+  "title": "很怪很怪",
+  "author": "周言赫",
+  "album": "很怪很怪",
+  "heat": 15503201,
+  "user_count": 54825,
+  "duration": 13,
+  "duration_formatted": "13秒",
+  "is_original": false,
+  "is_commerce_music": false,
+  "is_aed_music": false,
+  "has_copyright": true,
+  "can_background_play": true,
+  "update_time": "2026-12-12 06:52",
+  "files": {
+    "cover_image": "images/7705282186647767859.jpg",
+    "audio": "music/7705282186647767859.mp3",
+    "lyrics": ""
+  },
+  "high_peak": {
+    "time_range": "",
+    "start_seconds": null,
+    "duration_seconds": null
+  },
+  "tags": {
+    "Languages": null,
+    "Moods": null,
+    "Genres": null,
+    "Themes": null,
+    "SingingVersions": null
+  },
+  "music_info": {
+    "lyric_url": ""
+  },
+  "audio_info": {
+    "is_full_audio": true,
+    "audio_type": "full",
+    "has_chorus_segment": false
+  }
+}

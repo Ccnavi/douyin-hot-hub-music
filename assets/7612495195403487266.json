@@ -1,11 +1,11 @@
 {
   "id": "7612495195403487266",
-  "rank": 7,
+  "rank": 9,
   "title": "如果我一颗心被你俘虏",
   "author": "好久不见",
   "album": "",
   "heat": 17542190,
-  "user_count": 477645,
+  "user_count": 477539,
   "duration": 173,
   "duration_formatted": "173秒",
   "is_original": false,
@@ -13,7 +13,7 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-11 13:17",
+  "update_time": "2026-12-12 07:25",
   "files": {
     "cover_image": "images/7612495195403487266.jpg",
     "audio": "music/7612495195403487266.mp3",

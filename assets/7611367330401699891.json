@@ -1,11 +1,11 @@
 {
   "id": "7611367330401699891",
-  "rank": 3,
+  "rank": 4,
   "title": "Starlight (氛围纯享版)",
   "author": "BlastW",
   "album": "飞驰人生",
   "heat": 18345976,
-  "user_count": 3983375,
+  "user_count": 3983147,
   "duration": 132,
   "duration_formatted": "132秒",
   "is_original": false,
@@ -13,7 +13,7 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-11 13:16",
+  "update_time": "2026-12-12 06:52",
   "files": {
     "cover_image": "images/7611367330401699891.jpg",
     "audio": "music/7611367330401699891.mp3",

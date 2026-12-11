@@ -1,0 +1,54 @@
+{
+  "id": "7709024206973601793",
+  "rank": 10,
+  "title": "解药（再没有谁能像你对我好）",
+  "author": "项睿娴",
+  "album": "解药",
+  "heat": 16080917,
+  "user_count": 4241,
+  "duration": 25,
+  "duration_formatted": "25秒",
+  "is_original": false,
+  "is_commerce_music": false,
+  "is_aed_music": false,
+  "has_copyright": true,
+  "can_background_play": true,
+  "update_time": "2026-12-12 07:25",
+  "files": {
+    "cover_image": "images/7709024206973601793.jpg",
+    "audio": "music/7709024206973601793.mp3",
+    "lyrics": "lyrics/7709024206973601793.lrc",
+    "chorus_lyrics": "chorus_lyrics/7709024206973601793_chorus.lrc",
+    "raw_lyrics": "raw_lyrics/7709024206973601793.json",
+    "chorus_raw_lyrics": "raw_lyrics/7709024206973601793_chorus.json"
+  },
+  "high_peak": {
+    "time_range": "45.696秒 - 78.528秒 (持续32.832秒)",
+    "start_seconds": 45.696,
+    "duration_seconds": 32.832
+  },
+  "tags": {
+    "Languages": [
+      "Chinese"
+    ],
+    "Moods": [
+      "Sorrow"
+    ],
+    "Genres": [
+      "Pop",
+      "Chinese Pop"
+    ],
+    "Themes": [
+      "Love"
+    ],
+    "SingingVersions": null
+  },
+  "music_info": {
+    "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oMQBBOfCAlQDyklVAAAZb1fmtiBFGWErgEGENU"
+  },
+  "audio_info": {
+    "is_full_audio": false,
+    "audio_type": "chorus",
+    "has_chorus_segment": false
+  }
+}
