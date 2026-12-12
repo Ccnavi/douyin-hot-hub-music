@@ -5,7 +5,7 @@
   "author": "李荣浩",
   "album": "我不难过",
   "heat": 17195919,
-  "user_count": 91924,
+  "user_count": 135034,
   "duration": 25,
   "duration_formatted": "25秒",
   "is_original": false,
@@ -13,10 +13,10 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-12 06:52",
+  "update_time": "2026-12-12 20:39",
   "files": {
     "cover_image": "images/7716131592866974499.jpg",
-    "audio": "music/7716131592866974499.mp3",
+    "audio": "assets/music/7716131592866974499.mp3",
     "lyrics": ""
   },
   "high_peak": {

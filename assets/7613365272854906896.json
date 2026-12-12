@@ -5,7 +5,7 @@
   "author": "Prologue",
   "album": "Prologue_vol.1",
   "heat": 17218254,
-  "user_count": 155084,
+  "user_count": 155077,
   "duration": 60,
   "duration_formatted": "60秒",
   "is_original": false,
@@ -13,14 +13,11 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-12 07:25",
+  "update_time": "2026-12-12 21:17",
   "files": {
     "cover_image": "images/7613365272854906896.jpg",
     "audio": "music/7613365272854906896.mp3",
-    "lyrics": "lyrics/7613365272854906896.lrc",
-    "chorus_lyrics": "chorus_lyrics/7613365272854906896_chorus.lrc",
-    "raw_lyrics": "raw_lyrics/7613365272854906896.json",
-    "chorus_raw_lyrics": "raw_lyrics/7613365272854906896_chorus.json"
+    "lyrics": ""
   },
   "high_peak": {
     "time_range": "187.776秒 - 209.279秒 (持续21.503秒)",
