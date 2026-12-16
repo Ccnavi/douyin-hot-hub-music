@@ -1,11 +1,11 @@
 {
   "id": "7596326723956853558",
-  "rank": 50,
+  "rank": 49,
   "title": "太聪明R&B版（剪辑版）",
   "author": "Dave",
   "album": "太聪明R&B版",
   "heat": 16486441,
-  "user_count": 136230,
+  "user_count": 136201,
   "duration": 93,
   "duration_formatted": "93秒",
   "is_original": false,
@@ -13,9 +13,9 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-14 19:07",
+  "update_time": "2026-12-16 13:49",
   "files": {
-    "cover_image": "images/7596326723956853558.jpg",
+    "cover_image": "assets/images/7596326723956853558.jpg",
     "audio": "music/7596326723956853558.mp3",
     "lyrics": ""
   },
