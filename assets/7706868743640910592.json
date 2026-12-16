@@ -5,7 +5,7 @@
   "author": "Fozik佛子克",
   "album": "你的不经意",
   "heat": 19286561,
-  "user_count": 621884,
+  "user_count": 627364,
   "duration": 29,
   "duration_formatted": "29秒",
   "is_original": false,
@@ -13,10 +13,10 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-16 11:47",
+  "update_time": "2026-12-16 23:04",
   "files": {
-    "cover_image": "images/7706868743640910592.jpg",
-    "audio": "assets/music/7706868743640910592.mp3",
+    "cover_image": "assets/images/7706868743640910592.jpg",
+    "audio": "music/7706868743640910592.mp3",
     "lyrics": ""
   },
   "high_peak": {
