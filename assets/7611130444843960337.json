@@ -5,7 +5,7 @@
   "author": "DJ不眠星",
   "album": "传奇(Remix)",
   "heat": 17112667,
-  "user_count": 793875,
+  "user_count": 793920,
   "duration": 160,
   "duration_formatted": "160秒",
   "is_original": false,
@@ -13,12 +13,13 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-18 00:41",
+  "update_time": "2026-12-18 08:16",
   "files": {
-    "cover_image": "assets/images/7611130444843960337.jpg",
+    "cover_image": "images/7611130444843960337.jpg",
     "audio": "music/7611130444843960337.mp3",
-    "lyrics": "",
-    "chorus": "chorus/7611130444843960337_chorus.mp3"
+    "lyrics": "lyrics/7611130444843960337.lrc",
+    "chorus": "chorus/7611130444843960337_chorus.mp3",
+    "raw_lyrics": "raw_lyrics/7611130444843960337.json"
   },
   "high_peak": {
     "time_range": "0.000秒 - 33.600秒 (持续33.600秒)",
