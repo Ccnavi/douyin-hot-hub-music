@@ -1,22 +1,22 @@
 {
-  "id": "7706868743640910592",
-  "rank": 13,
-  "title": "你的不经意_架子鼓",
+  "id": "7716169464990944036",
+  "rank": 4,
+  "title": "我说想见你_不管今天是星期几",
   "author": "Fozik佛子克",
-  "album": "你的不经意",
-  "heat": 19286561,
-  "user_count": 637085,
-  "duration": 29,
-  "duration_formatted": "29秒",
+  "album": "我说想见你",
+  "heat": 17598906,
+  "user_count": 23489,
+  "duration": 30,
+  "duration_formatted": "30秒",
   "is_original": false,
   "is_commerce_music": false,
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-18 08:15",
+  "update_time": "2026-12-18 22:32",
   "files": {
-    "cover_image": "images/7706868743640910592.jpg",
-    "audio": "music/7706868743640910592.mp3",
+    "cover_image": "images/7716169464990944036.jpg",
+    "audio": "music/7716169464990944036.mp3",
     "lyrics": ""
   },
   "high_peak": {
@@ -26,9 +26,16 @@
   },
   "tags": {
     "Languages": null,
-    "Moods": null,
-    "Genres": null,
-    "Themes": null,
+    "Moods": [
+      "Lonely"
+    ],
+    "Genres": [
+      "Chinese Pop",
+      "Pop"
+    ],
+    "Themes": [
+      "Rainy"
+    ],
     "SingingVersions": null
   },
   "music_info": {
