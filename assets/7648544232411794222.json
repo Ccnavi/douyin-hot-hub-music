@@ -1,46 +1,42 @@
 {
   "id": "7648544232411794222",
   "rank": 2,
-  "title": "@天晴晴创作的原声",
-  "author": "天晴晴",
+  "title": "Баллада（民谣）",
+  "author": "Xcho",
   "album": "",
   "heat": 18861903,
-  "user_count": 455142,
+  "user_count": 498149,
   "duration": 35,
   "duration_formatted": "35秒",
   "is_original": false,
   "is_commerce_music": false,
-  "is_aed_music": true,
+  "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-20 02:05",
+  "update_time": "2026-12-20 13:53",
   "files": {
     "cover_image": "images/7648544232411794222.jpg",
     "audio": "music/7648544232411794222.mp3",
-    "lyrics": ""
+    "lyrics": "",
+    "chorus": "chorus/7648544232411794222_chorus.mp3"
   },
   "high_peak": {
-    "time_range": "",
-    "start_seconds": null,
-    "duration_seconds": null
+    "time_range": "15.168秒 - 35.904秒 (持续20.736秒)",
+    "start_seconds": 15.168,
+    "duration_seconds": 20.736
   },
   "tags": {
-    "Languages": [
-      "non_vocal"
-    ],
+    "Languages": null,
     "Moods": [
-      "Sorrow"
+      "Miss"
     ],
     "Genres": [
-      "Pop",
-      "Hip Hop/Rap"
+      "Pop"
     ],
     "Themes": [
-      "Love"
+      "Rainy"
     ],
-    "SingingVersions": [
-      "Seed"
-    ]
+    "SingingVersions": null
   },
   "music_info": {
     "lyric_url": ""
@@ -48,6 +44,6 @@
   "audio_info": {
     "is_full_audio": true,
     "audio_type": "full",
-    "has_chorus_segment": false
+    "has_chorus_segment": true
   }
 }
