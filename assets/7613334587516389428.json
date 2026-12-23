@@ -5,7 +5,7 @@
   "author": "M3mo",
   "album": "",
   "heat": 16731198,
-  "user_count": 238078,
+  "user_count": 238157,
   "duration": 121,
   "duration_formatted": "121秒",
   "is_original": false,
@@ -13,12 +13,15 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-22 16:27",
+  "update_time": "2026-12-24 05:52",
   "files": {
     "cover_image": "images/7613334587516389428.jpg",
     "audio": "music/7613334587516389428.mp3",
-    "lyrics": "",
-    "chorus": "chorus/7613334587516389428_chorus.mp3"
+    "lyrics": "lyrics/7613334587516389428.lrc",
+    "chorus": "chorus/7613334587516389428_chorus.mp3",
+    "chorus_lyrics": "chorus_lyrics/7613334587516389428_chorus.lrc",
+    "raw_lyrics": "raw_lyrics/7613334587516389428.json",
+    "chorus_raw_lyrics": "raw_lyrics/7613334587516389428_chorus.json"
   },
   "high_peak": {
     "time_range": "0.000秒 - 16.128秒 (持续16.128秒)",
@@ -44,7 +47,7 @@
     ]
   },
   "music_info": {
-    "lyric_url": ""
+    "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocQEn9zxBBwKlQtrDAiAgEEiZCyHAS4ftABrAe"
   },
   "audio_info": {
     "is_full_audio": true,
