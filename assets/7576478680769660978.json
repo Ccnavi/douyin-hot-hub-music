@@ -5,7 +5,7 @@
   "author": "空白格",
   "album": "一滴泪的重量",
   "heat": 16720655,
-  "user_count": 1512172,
+  "user_count": 1511459,
   "duration": 183,
   "duration_formatted": "183秒",
   "is_original": false,
@@ -13,12 +13,15 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-24 13:35",
+  "update_time": "2026-12-25 06:53",
   "files": {
     "cover_image": "images/7576478680769660978.jpg",
     "audio": "music/7576478680769660978.mp3",
-    "lyrics": "",
-    "chorus": "chorus/7576478680769660978_chorus.mp3"
+    "lyrics": "lyrics/7576478680769660978.lrc",
+    "chorus": "chorus/7576478680769660978_chorus.mp3",
+    "chorus_lyrics": "chorus_lyrics/7576478680769660978_chorus.lrc",
+    "raw_lyrics": "raw_lyrics/7576478680769660978.json",
+    "chorus_raw_lyrics": "raw_lyrics/7576478680769660978_chorus.json"
   },
   "high_peak": {
     "time_range": "118.656秒 - 176.448秒 (持续57.792秒)",
@@ -48,7 +51,7 @@
     ]
   },
   "music_info": {
-    "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o80eBDTWEFgAcBAanD6EiRtACEAzAAFiSnCkef"
+    "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/o80eBDTWEFgAcBAanD6EiRtACEAzAAFiSnCkef"
   },
   "audio_info": {
     "is_full_audio": true,
