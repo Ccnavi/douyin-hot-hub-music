@@ -5,7 +5,7 @@
   "author": "@天子",
   "album": "Africa",
   "heat": 16923027,
-  "user_count": 234285,
+  "user_count": 234295,
   "duration": 101,
   "duration_formatted": "101秒",
   "is_original": false,
@@ -13,11 +13,12 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-26 01:38",
+  "update_time": "2026-12-26 06:29",
   "files": {
     "cover_image": "images/7543081193115584539.jpg",
-    "audio": "assets/music/7543081193115584539.mp3",
-    "lyrics": ""
+    "audio": "music/7543081193115584539.mp3",
+    "lyrics": "",
+    "chorus": "chorus/7543081193115584539_chorus.mp3"
   },
   "high_peak": {
     "time_range": "2.688秒 - 18.624秒 (持续15.936秒)",
@@ -44,8 +45,8 @@
     "lyric_url": ""
   },
   "audio_info": {
-    "is_full_audio": false,
-    "audio_type": "chorus",
-    "has_chorus_segment": false
+    "is_full_audio": true,
+    "audio_type": "full",
+    "has_chorus_segment": true
   }
 }
