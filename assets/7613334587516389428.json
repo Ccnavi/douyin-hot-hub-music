@@ -5,7 +5,7 @@
   "author": "M3mo",
   "album": "",
   "heat": 16731198,
-  "user_count": 238238,
+  "user_count": 238243,
   "duration": 121,
   "duration_formatted": "121秒",
   "is_original": false,
@@ -13,7 +13,7 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-25 06:53",
+  "update_time": "2026-12-25 12:12",
   "files": {
     "cover_image": "images/7613334587516389428.jpg",
     "audio": "music/7613334587516389428.mp3",
@@ -47,7 +47,7 @@
     ]
   },
   "music_info": {
-    "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocQEn9zxBBwKlQtrDAiAgEEiZCyHAS4ftABrAe"
+    "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/ocQEn9zxBBwKlQtrDAiAgEEiZCyHAS4ftABrAe"
   },
   "audio_info": {
     "is_full_audio": true,
