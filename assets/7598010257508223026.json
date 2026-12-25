@@ -1,11 +1,11 @@
 {
   "id": "7598010257508223026",
-  "rank": 12,
+  "rank": 11,
   "title": "马年进行曲",
   "author": "行走的荷尔蒙",
   "album": "马年进行曲",
   "heat": 17423830,
-  "user_count": 4000205,
+  "user_count": 4000515,
   "duration": 205,
   "duration_formatted": "205秒",
   "is_original": false,
@@ -13,7 +13,7 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-25 18:56",
+  "update_time": "2026-12-26 01:37",
   "files": {
     "cover_image": "images/7598010257508223026.jpg",
     "audio": "music/7598010257508223026.mp3",
