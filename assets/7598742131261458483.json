@@ -5,7 +5,7 @@
   "author": "Fkll",
   "album": "You And Me",
   "heat": 16734760,
-  "user_count": 1136727,
+  "user_count": 1136634,
   "duration": 178,
   "duration_formatted": "178秒",
   "is_original": false,
@@ -13,12 +13,11 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-27 05:34",
+  "update_time": "2026-12-27 17:29",
   "files": {
     "cover_image": "images/7598742131261458483.jpg",
-    "audio": "music/7598742131261458483.mp3",
-    "lyrics": "",
-    "chorus": "chorus/7598742131261458483_chorus.mp3"
+    "audio": "assets/music/7598742131261458483.mp3",
+    "lyrics": ""
   },
   "high_peak": {
     "time_range": "27.456秒 - 59.520秒 (持续32.064秒)",
@@ -49,8 +48,8 @@
     "lyric_url": ""
   },
   "audio_info": {
-    "is_full_audio": true,
-    "audio_type": "full",
-    "has_chorus_segment": true
+    "is_full_audio": false,
+    "audio_type": "chorus",
+    "has_chorus_segment": false
   }
 }
