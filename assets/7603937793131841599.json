@@ -5,7 +5,7 @@
   "author": "昨夜梦醒",
   "album": "风景",
   "heat": 17615912,
-  "user_count": 757855,
+  "user_count": 757869,
   "duration": 134,
   "duration_formatted": "134秒",
   "is_original": false,
@@ -13,11 +13,12 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-27 23:12",
+  "update_time": "2026-12-28 03:41",
   "files": {
     "cover_image": "images/7603937793131841599.jpg",
-    "audio": "assets/music/7603937793131841599.mp3",
-    "lyrics": ""
+    "audio": "music/7603937793131841599.mp3",
+    "lyrics": "",
+    "chorus": "chorus/7603937793131841599_chorus.mp3"
   },
   "high_peak": {
     "time_range": "92.736秒 - 120.192秒 (持续27.456秒)",
@@ -47,8 +48,8 @@
     "lyric_url": ""
   },
   "audio_info": {
-    "is_full_audio": false,
-    "audio_type": "chorus",
-    "has_chorus_segment": false
+    "is_full_audio": true,
+    "audio_type": "full",
+    "has_chorus_segment": true
   }
 }
