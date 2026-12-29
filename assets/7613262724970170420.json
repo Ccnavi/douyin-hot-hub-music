@@ -5,7 +5,7 @@
   "author": "时弦Sienn",
   "album": "",
   "heat": 16644672,
-  "user_count": 125401,
+  "user_count": 125394,
   "duration": 19,
   "duration_formatted": "19秒",
   "is_original": false,
@@ -13,12 +13,11 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-28 23:07",
+  "update_time": "2026-12-29 09:24",
   "files": {
     "cover_image": "images/7613262724970170420.jpg",
-    "audio": "music/7613262724970170420.mp3",
+    "audio": "assets/music/7613262724970170420.mp3",
     "lyrics": "lyrics/7613262724970170420.lrc",
-    "chorus": "chorus/7613262724970170420_chorus.mp3",
     "chorus_lyrics": "chorus_lyrics/7613262724970170420_chorus.lrc",
     "raw_lyrics": "raw_lyrics/7613262724970170420.json",
     "chorus_raw_lyrics": "raw_lyrics/7613262724970170420_chorus.json"
@@ -53,6 +52,6 @@
   "audio_info": {
     "is_full_audio": false,
     "audio_type": "chorus",
-    "has_chorus_segment": true
+    "has_chorus_segment": false
   }
 }

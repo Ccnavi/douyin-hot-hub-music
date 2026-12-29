@@ -5,7 +5,7 @@
   "author": "5757E",
   "album": "",
   "heat": 17823739,
-  "user_count": 361499,
+  "user_count": 361477,
   "duration": 32,
   "duration_formatted": "32秒",
   "is_original": false,
@@ -13,11 +13,12 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-28 22:12",
+  "update_time": "2026-12-29 07:39",
   "files": {
     "cover_image": "images/7614134406065145891.jpg",
-    "audio": "assets/music/7614134406065145891.mp3",
+    "audio": "music/7614134406065145891.mp3",
     "lyrics": "lyrics/7614134406065145891.lrc",
+    "chorus": "chorus/7614134406065145891_chorus.mp3",
     "chorus_lyrics": "chorus_lyrics/7614134406065145891_chorus.lrc",
     "raw_lyrics": "raw_lyrics/7614134406065145891.json",
     "chorus_raw_lyrics": "raw_lyrics/7614134406065145891_chorus.json"
@@ -50,6 +51,6 @@
   "audio_info": {
     "is_full_audio": false,
     "audio_type": "chorus",
-    "has_chorus_segment": false
+    "has_chorus_segment": true
   }
 }
