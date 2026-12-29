@@ -5,7 +5,7 @@
   "author": "RePlus (リプラス)",
   "album": "RELAX and SMOOTH",
   "heat": 16229643,
-  "user_count": 224162,
+  "user_count": 224236,
   "duration": 229,
   "duration_formatted": "229秒",
   "is_original": false,
@@ -13,11 +13,12 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-29 15:15",
+  "update_time": "2026-12-30 07:42",
   "files": {
     "cover_image": "images/7330698422363686948.jpg",
-    "audio": "assets/music/7330698422363686948.mp3",
-    "lyrics": ""
+    "audio": "music/7330698422363686948.mp3",
+    "lyrics": "",
+    "chorus": "chorus/7330698422363686948_chorus.mp3"
   },
   "high_peak": {
     "time_range": "25.344秒 - 74.879秒 (持续49.535秒)",
@@ -43,8 +44,8 @@
     "lyric_url": ""
   },
   "audio_info": {
-    "is_full_audio": false,
-    "audio_type": "chorus",
-    "has_chorus_segment": false
+    "is_full_audio": true,
+    "audio_type": "full",
+    "has_chorus_segment": true
   }
 }
