@@ -5,7 +5,7 @@
   "author": "DJ小念",
   "album": "十二生肖闯江湖",
   "heat": 16487212,
-  "user_count": 51313,
+  "user_count": 51330,
   "duration": 77,
   "duration_formatted": "77秒",
   "is_original": false,
@@ -13,15 +13,12 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2026-12-31 08:24",
+  "update_time": "2026-12-31 18:09",
   "files": {
     "cover_image": "images/7455601874746591249.jpg",
     "audio": "music/7455601874746591249.mp3",
-    "lyrics": "lyrics/7455601874746591249.lrc",
-    "chorus": "chorus/7455601874746591249_chorus.mp3",
-    "chorus_lyrics": "chorus_lyrics/7455601874746591249_chorus.lrc",
-    "raw_lyrics": "raw_lyrics/7455601874746591249.json",
-    "chorus_raw_lyrics": "raw_lyrics/7455601874746591249_chorus.json"
+    "lyrics": "",
+    "chorus": "chorus/7455601874746591249_chorus.mp3"
   },
   "high_peak": {
     "time_range": "17.472秒 - 33.792秒 (持续16.320秒)",
