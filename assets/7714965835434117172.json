@@ -1,0 +1,57 @@
+{
+  "id": "7714965835434117172",
+  "rank": 10,
+  "title": "未拨来电（每天都想拨通你号码）",
+  "author": "游客j6jsy",
+  "album": "",
+  "heat": 19359704,
+  "user_count": 7047,
+  "duration": 32,
+  "duration_formatted": "32秒",
+  "is_original": false,
+  "is_commerce_music": false,
+  "is_aed_music": false,
+  "has_copyright": true,
+  "can_background_play": true,
+  "update_time": "2027-01-02 03:03",
+  "files": {
+    "cover_image": "images/7714965835434117172.jpg",
+    "audio": "music/7714965835434117172.mp3",
+    "lyrics": "lyrics/7714965835434117172.lrc",
+    "chorus_lyrics": "chorus_lyrics/7714965835434117172_chorus.lrc",
+    "raw_lyrics": "raw_lyrics/7714965835434117172.json",
+    "chorus_raw_lyrics": "raw_lyrics/7714965835434117172_chorus.json"
+  },
+  "high_peak": {
+    "time_range": "64.319秒 - 80.446秒 (持续16.127秒)",
+    "start_seconds": 64.319,
+    "duration_seconds": 16.127
+  },
+  "tags": {
+    "Languages": [
+      "Chinese"
+    ],
+    "Moods": [
+      "Sorrow"
+    ],
+    "Genres": [
+      "Chinese Pop",
+      "Pop"
+    ],
+    "Themes": [
+      "Love"
+    ],
+    "SingingVersions": [
+      "High Quality",
+      "Seed"
+    ]
+  },
+  "music_info": {
+    "lyric_url": "https://sf6-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oEmDFBCeOtjAbA8QEAAxEfdZQ7EJrECusBnZgw"
+  },
+  "audio_info": {
+    "is_full_audio": false,
+    "audio_type": "chorus",
+    "has_chorus_segment": false
+  }
+}

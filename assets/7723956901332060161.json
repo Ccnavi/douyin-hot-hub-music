@@ -1,0 +1,58 @@
+{
+  "id": "7723956901332060161",
+  "rank": 4,
+  "title": "接运歌 （大富大贵）",
+  "author": "宝石Gem",
+  "album": "",
+  "heat": 15994301,
+  "user_count": 13018,
+  "duration": 33,
+  "duration_formatted": "33秒",
+  "is_original": false,
+  "is_commerce_music": false,
+  "is_aed_music": false,
+  "has_copyright": true,
+  "can_background_play": true,
+  "update_time": "2027-01-02 02:43",
+  "files": {
+    "cover_image": "assets/images/7723956901332060161.jpg",
+    "audio": "music/7723956901332060161.mp3",
+    "lyrics": "lyrics/7723956901332060161.lrc",
+    "chorus_lyrics": "chorus_lyrics/7723956901332060161_chorus.lrc",
+    "raw_lyrics": "raw_lyrics/7723956901332060161.json",
+    "chorus_raw_lyrics": "raw_lyrics/7723956901332060161_chorus.json"
+  },
+  "high_peak": {
+    "time_range": "104.640秒 - 120.767秒 (持续16.127秒)",
+    "start_seconds": 104.64,
+    "duration_seconds": 16.127
+  },
+  "tags": {
+    "Languages": [
+      "Chinese"
+    ],
+    "Moods": [
+      "Happy",
+      "Dynamic"
+    ],
+    "Genres": [
+      "Pop",
+      "Chinese Pop"
+    ],
+    "Themes": [
+      "Spring",
+      "Summer",
+      "Dance",
+      "Low"
+    ],
+    "SingingVersions": null
+  },
+  "music_info": {
+    "lyric_url": "https://sf11-cdn-tos.douyinstatic.com/obj/tos-cn-v-2774c002/oEEsCo1BQ14p32syBAE8JmiAPAAAHwf1iAWA2W"
+  },
+  "audio_info": {
+    "is_full_audio": false,
+    "audio_type": "chorus",
+    "has_chorus_segment": false
+  }
+}
