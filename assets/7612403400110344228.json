@@ -5,7 +5,7 @@
   "author": "鱼饼吃橘子",
   "album": "",
   "heat": 16258963,
-  "user_count": 33489,
+  "user_count": 33492,
   "duration": 199,
   "duration_formatted": "199秒",
   "is_original": false,
@@ -13,11 +13,12 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2027-01-01 06:56",
+  "update_time": "2027-01-01 12:14",
   "files": {
     "cover_image": "images/7612403400110344228.jpg",
-    "audio": "assets/music/7612403400110344228.mp3",
-    "lyrics": ""
+    "audio": "music/7612403400110344228.mp3",
+    "lyrics": "",
+    "chorus": "chorus/7612403400110344228_chorus.mp3"
   },
   "high_peak": {
     "time_range": "103.488秒 - 130.752秒 (持续27.264秒)",
@@ -48,8 +49,8 @@
     "lyric_url": ""
   },
   "audio_info": {
-    "is_full_audio": false,
-    "audio_type": "chorus",
-    "has_chorus_segment": false
+    "is_full_audio": true,
+    "audio_type": "full",
+    "has_chorus_segment": true
   }
 }

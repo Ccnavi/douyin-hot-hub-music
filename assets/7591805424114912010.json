@@ -5,7 +5,7 @@
   "author": "dizzydizzo蔡诗芸",
   "album": "雨过后的风景（情绪版）",
   "heat": 16461692,
-  "user_count": 2774777,
+  "user_count": 2774693,
   "duration": 31,
   "duration_formatted": "31秒",
   "is_original": false,
@@ -13,12 +13,15 @@
   "is_aed_music": false,
   "has_copyright": true,
   "can_background_play": true,
-  "update_time": "2027-01-01 06:40",
+  "update_time": "2027-01-01 11:38",
   "files": {
     "cover_image": "images/7591805424114912010.jpg",
     "audio": "music/7591805424114912010.mp3",
-    "lyrics": "",
-    "chorus": "chorus/7591805424114912010_chorus.mp3"
+    "lyrics": "lyrics/7591805424114912010.lrc",
+    "chorus": "chorus/7591805424114912010_chorus.mp3",
+    "chorus_lyrics": "chorus_lyrics/7591805424114912010_chorus.lrc",
+    "raw_lyrics": "raw_lyrics/7591805424114912010.json",
+    "chorus_raw_lyrics": "raw_lyrics/7591805424114912010_chorus.json"
   },
   "high_peak": {
     "time_range": "29.760秒 - 57.599秒 (持续27.839秒)",
